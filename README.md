@@ -4,7 +4,7 @@
 
 # 🧠 GFG-160 — Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-2-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--25-green?style=for-the-badge)
 
@@ -18,24 +18,27 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **1** |
+| 🟢 Easy | **2** |
 | 🟡 Medium | **0** |
 | 🔴 Hard | **0** |
-| **Total** | **1** |
+| **Total** | **2** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **1** |
+| Java | **2** |
 
 ## 📂 Repository Structure
 
 ```
 📦 GFG-160/
 ├── README.md
-└── 001-second-largest/
-    ├── 001-second-largest.java
+├── 001-second-largest/
+│   ├── 001-second-largest.java
+│   └── README.md
+└── 002-move-all-zeroes-to-end/
+    ├── 002-move-all-zeroes-to-end.java
     └── README.md
 ```
 
@@ -46,6 +49,7 @@
 | Day | Problem | Difficulty | Language | Complexity | Solution | Notes |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|
 | 01 | [Second Largest](https://www.geeksforgeeks.org/problems/second-largest3735/1) | ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green) | Java | `O(n)` / `O(1)` | [001-second-largest.java](./001-second-largest/001-second-largest.java) | [README.md](./001-second-largest/README.md) |
+| 02 | [Move All Zeroes to End](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green) | Java | `O(n)` / `O(1)` | [002-move-all-zeroes-to-end.java](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java) | [README.md](./002-move-all-zeroes-to-end/README.md) |
 
 ---
 
