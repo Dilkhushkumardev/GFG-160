@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD010 MD013 MD033 MD041 -->
 <h2><a href="https://www.geeksforgeeks.org/problems/reverse-an-array/0">3. Reverse Array</a></h2><h3>Easy</h3><hr><p>Given an array of integers <code>arr[]</code>, reverse the array in place.</p>
 
 <p>&nbsp;</p>

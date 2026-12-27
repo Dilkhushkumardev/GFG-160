@@ -86,7 +86,7 @@
     <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 04 • Reversal Algorithm • In-Place</text>
 
     <text x="536" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">02</text>
-    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public void <tspan fill="#FDE047">rotateArr</tspan><tspan fill="#E2E8F0">(int[] arr, int d) {</tspan></text>
+    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public void <tspan fill="#A5F3FC">rotateArr</tspan><tspan fill="#E2E8F0">(int[] arr, int d) {</tspan></text>
 
     <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
     <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">d %= arr.length; <tspan fill="#4ADE80">reverse</tspan>(arr, <tspan fill="#2DD4BF">0</tspan>, d - <tspan fill="#2DD4BF">1</tspan>);</text>

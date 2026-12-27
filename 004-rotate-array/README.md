@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD010 MD013 MD033 MD041 -->
 <h2><a href="https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1">4. Rotate Array</a></h2><h3>Medium</h3><hr><p>Given an array <code>arr[]</code>. Rotate the array to the left (counter-clockwise direction) by <code>d</code> steps, where <em>d</em> is a positive integer. Do the mentioned change in the array in place.</p>
 
 <p><strong>Note:</strong> Consider the array as circular.</p>

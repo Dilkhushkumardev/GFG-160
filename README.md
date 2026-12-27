@@ -98,7 +98,7 @@
 
 ---
 
-## ⚡ Compile Locally
+## 💻 Compile Locally
 
 <details>
 <summary>Compile any GFG <code>Solution</code> class locally with <strong>javac</strong></summary>

@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD010 MD013 MD033 MD041 -->
 <h2><a href="https://www.geeksforgeeks.org/problems/second-largest3735/1">1. Second Largest</a></h2><h3>Easy</h3><hr><p>Given an array of positive integers <code>arr[]</code>, return the second largest element from the array. If the second largest element doesn't exist then return <code>-1</code>.</p>
 
 <p><strong>Note:</strong> The second largest element should not be equal to the largest element.</p>

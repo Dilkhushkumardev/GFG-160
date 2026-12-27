@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD010 MD013 MD033 MD041 -->
 <h2><a href="https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1">2. Move All Zeroes to End</a></h2><h3>Easy</h3><hr><p>Given an array <code>arr[]</code> of non-negative integers, move all the zeros to the end of the array while maintaining the relative order of the non-zero elements. Perform the operation in place, without using an extra array.</p>
 
 <p>&nbsp;</p>
