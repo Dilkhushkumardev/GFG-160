@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 94" width="100%" role="img" aria-label="GFG 160 Repository Highlights">
+  <defs>
+    <linearGradient id="hlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C17" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="1" y="2" width="308" height="90" rx="14" fill="url(#hlBg)" stroke="#1E293B" stroke-width="1.6" />
+  <rect x="20" y="2" width="76" height="3" rx="1.5" fill="#22C55E" />
+  <rect x="20" y="22" width="42" height="42" rx="11" fill="#052E16" stroke="#16A34A" stroke-width="1.2" />
+  <path d="M35 37 l-6 6 l6 6 M47 37 l6 6 l-6 6 M43 35 l-4 16" fill="none" stroke="#4ADE80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">Optimal Java Code</text>
+  <text x="76" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">Clean, readable class Solution</text>
+  <text x="76" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4ADE80">In-place • Zero bloat</text>
+
+  <!-- Card 2 -->
+  <rect x="326" y="2" width="308" height="90" rx="14" fill="url(#hlBg)" stroke="#1E293B" stroke-width="1.6" />
+  <rect x="345" y="2" width="76" height="3" rx="1.5" fill="#2DD4BF" />
+  <rect x="345" y="22" width="42" height="42" rx="11" fill="#042F2E" stroke="#0D9488" stroke-width="1.2" />
+  <path d="M368 31 l-8 13 h7 l-2 10 l9 -14 h-7 z" fill="#2DD4BF" />
+  <text x="401" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">Complexity Analyzed</text>
+  <text x="401" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">Verified Time &amp; Space bounds</text>
+  <text x="401" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2DD4BF">Pattern-tagged index</text>
+
+  <!-- Card 3 -->
+  <rect x="651" y="2" width="308" height="90" rx="14" fill="url(#hlBg)" stroke="#1E293B" stroke-width="1.6" />
+  <rect x="670" y="2" width="76" height="3" rx="1.5" fill="#38BDF8" />
+  <rect x="670" y="22" width="42" height="42" rx="11" fill="#0C2438" stroke="#0284C7" stroke-width="1.2" />
+  <rect x="682" y="33" width="18" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8" />
+  <line x1="686" y1="39" x2="696" y2="39" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="686" y1="44" x2="696" y2="44" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="686" y1="49" x2="692" y2="49" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" />
+  <text x="726" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">Full Problem Notes</text>
+  <text x="726" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">Dedicated README per problem</text>
+  <text x="726" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">Examples &amp; constraints</text>
+</svg>

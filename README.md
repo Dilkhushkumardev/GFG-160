@@ -5,13 +5,17 @@
   <img src="./assets/banner.svg" alt="GFG 160 - 160 Days of Problem Solving in Java" width="100%" />
 </a>
 
-<br /><br />
+<br />
+
+<a href="https://www.geeksforgeeks.org/batch/gfg-160-problems">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1100&color=4ADE80&center=true&vCenter=true&width=640&lines=160+Days+of+DSA+Mastery+%E2%80%A2+GeeksforGeeks;Optimal+Java+Solutions+%E2%80%A2+Time+%26+Space+Verified;Day+03+Completed%3A+Reverse+Array+%E2%80%A2+O(n)+%2F+O(1)" alt="GFG 160 Animated Tagline" />
+</a>
 
 <p>
   <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems"><img src="https://img.shields.io/badge/GeeksforGeeks-GFG_160-16A34A?style=flat-square&labelColor=0F172A&logo=geeksforgeeks&logoColor=white" alt="GFG 160" /></a>
   <img src="https://img.shields.io/badge/Language-Java-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Solved-3_%2F_160-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 3 of 160" />
-  <img src="https://img.shields.io/badge/Current-Day_03-2DD4BF?style=flat-square&labelColor=0F172A" alt="Current Day 03" />
+  <img src="https://img.shields.io/badge/Streak-Day_03-2DD4BF?style=flat-square&labelColor=0F172A" alt="Current Day 03" />
 </p>
 
 <p>
@@ -23,7 +27,13 @@
   <a href="#-explore-more">Explore More</a>
 </p>
 
+<br />
+
+<img src="./assets/highlights.svg" alt="GFG 160 Highlights" width="100%" />
+
 </div>
+
+<br />
 
 > [!NOTE]
 > Tracking every problem solved in GeeksforGeeks' **GFG 160** challenge (`160 Days • DSA in Java`) with clean **Java** implementations, verified problem statements, examples, constraints, and time/space complexity notes.
@@ -47,9 +57,9 @@
 
 | Day | Problem | Pattern | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **01** | [**Second Largest**](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Single Pass` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./001-second-largest/001-second-largest.java) | [`Notes`](./001-second-largest/README.md) |
-| **02** | [**Move All Zeroes to End**](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java) | [`Notes`](./002-move-all-zeroes-to-end/README.md) |
-| **03** | [**Reverse Array**](https://www.geeksforgeeks.org/problems/reverse-an-array/0) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./003-reverse-an-array/003-reverse-an-array.java) | [`Notes`](./003-reverse-an-array/README.md) |
+| **01** | [**Second Largest**](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Single Pass` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./001-second-largest/001-second-largest.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./001-second-largest/README.md) |
+| **02** | [**Move All Zeroes to End**](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./002-move-all-zeroes-to-end/README.md) |
+| **03** | [**Reverse Array**](https://www.geeksforgeeks.org/problems/reverse-an-array/0) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./003-reverse-an-array/003-reverse-an-array.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./003-reverse-an-array/README.md) |
 
 </details>
 

@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 124" width="100%" role="img" aria-label="LEETCODE Solutions Repository">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 132" width="100%" role="img" aria-label="LEETCODE Solutions Repository">
   <defs>
     <linearGradient id="lcBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090F1D" />
-      <stop offset="100%" stop-color="#092127" />
+      <stop offset="0%" stop-color="#070C17" />
+      <stop offset="100%" stop-color="#08242B" />
     </linearGradient>
     <radialGradient id="lcGlow" cx="90%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.18" />
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="298" height="122" rx="14" fill="url(#lcBg)" stroke="#1E293B" stroke-width="2" />
-  <rect x="2" y="2" width="296" height="120" rx="13" fill="url(#lcGlow)" />
-  <rect x="20" y="1" width="96" height="3" rx="1.5" fill="#2DD4BF" />
-  <rect x="20" y="22" width="38" height="38" rx="10" fill="#042F2E" stroke="#0D9488" stroke-width="1.2" />
-  <text x="39" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="800" fill="#2DD4BF">{ }</text>
-  <text x="70" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">LEETCODE</text>
-  <text x="70" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Algorithm Practice • Java</text>
-  <line x1="20" y1="78" x2="280" y2="78" stroke="#1E293B" stroke-width="1" />
-  <text x="20" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2DD4BF">Open Repository</text>
-  <text x="280" y="103" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#2DD4BF">&#8594;</text>
+  <rect x="1" y="1" width="298" height="130" rx="15" fill="url(#lcBg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="2" y="2" width="296" height="128" rx="14" fill="url(#lcGlow)" />
+  <rect x="20" y="1" width="104" height="3" rx="1.5" fill="#2DD4BF" />
+
+  <!-- Code Braces Icon -->
+  <rect x="20" y="22" width="40" height="40" rx="11" fill="#042F2E" stroke="#0D9488" stroke-width="1.2" />
+  <path d="M35 34 c-2 0 -3 1 -3 3 v3 c0 1.2 -0.8 2 -2 2 c1.2 0 2 0.8 2 2 v3 c0 2 1 3 3 3 M45 34 c2 0 3 1 3 3 v3 c0 1.2 0.8 2 2 2 c-1.2 0 -2 0.8 -2 2 v3 c0 2 -1 3 -3 3" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="72" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">LEETCODE</text>
+  <text x="72" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Algorithm Practice • Java</text>
+
+  <line x1="20" y1="82" x2="280" y2="82" stroke="#1E293B" stroke-width="1" />
+  <rect x="20" y="94" width="82" height="22" rx="6" fill="#042F2E" stroke="#0D9488" stroke-width="1" />
+  <text x="61" y="108.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#5EEAD4">ALGORITHMS</text>
+  <text x="280" y="109" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2DD4BF">Open Repo  &#8594;</text>
 </svg>

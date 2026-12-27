@@ -1,99 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="100%" role="img" aria-label="GFG 160 - 160 Days of Problem Solving in Java">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 288" width="100%" role="img" aria-label="GFG 160 - 160 Days of Problem Solving in Java">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A13" />
-      <stop offset="52%" stop-color="#0C1424" />
-      <stop offset="100%" stop-color="#071F1A" />
+      <stop offset="0%" stop-color="#040812" />
+      <stop offset="48%" stop-color="#0A1426" />
+      <stop offset="100%" stop-color="#05231B" />
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22C55E" />
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ADE80" />
       <stop offset="50%" stop-color="#10B981" />
-      <stop offset="100%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#22D3EE" />
     </linearGradient>
-    <linearGradient id="codeStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#16A34A" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.25" />
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.65" />
     </linearGradient>
-    <radialGradient id="glowRight" cx="82%" cy="22%" r="55%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    <radialGradient id="auroraRight" cx="78%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowLeft" cx="14%" cy="88%" r="48%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16" />
+    <radialGradient id="auroraLeft" cx="18%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
     </radialGradient>
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#34D399" fill-opacity="0.13" />
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+      <circle cx="0" cy="0" r="1.1" fill="#34D399" fill-opacity="0.22" />
     </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
   </defs>
 
-  <!-- Main Backdrop -->
-  <rect x="1" y="1" width="958" height="254" rx="18" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2" />
-  <rect x="2" y="2" width="956" height="252" rx="17" fill="url(#dotGrid)" />
-  <rect x="2" y="2" width="956" height="252" rx="17" fill="url(#glowRight)" />
-  <rect x="2" y="2" width="956" height="252" rx="17" fill="url(#glowLeft)" />
+  <!-- Main Card Frame -->
+  <rect x="1" y="1" width="958" height="286" rx="20" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2" />
+  <rect x="2" y="2" width="956" height="284" rx="19" fill="url(#cyberGrid)" />
+  <rect x="2" y="2" width="956" height="284" rx="19" fill="url(#auroraRight)" />
+  <rect x="2" y="2" width="956" height="284" rx="19" fill="url(#auroraLeft)" />
 
-  <!-- Top & Bottom Accent Lines -->
-  <rect x="44" y="1" width="240" height="3" rx="1.5" fill="url(#accentGrad)" />
-  <rect x="656" y="252" width="260" height="3" rx="1.5" fill="url(#accentGrad)" opacity="0.65" />
+  <!-- Top & Bottom Neon Accent Strips -->
+  <rect x="44" y="1" width="280" height="3.5" rx="1.75" fill="url(#titleGrad)" />
+  <rect x="616" y="283.5" width="300" height="3.5" rx="1.75" fill="url(#titleGrad)" opacity="0.75" />
 
-  <!-- Live Status Pill -->
-  <rect x="44" y="30" width="276" height="28" rx="14" fill="#09151B" stroke="#166534" stroke-width="1.2" />
-  <circle cx="62" cy="44" r="4" fill="#22C55E">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  <!-- Live Challenge Badge -->
+  <rect x="44" y="30" width="296" height="30" rx="15" fill="#06281B" stroke="#16A34A" stroke-width="1.2" />
+  <circle cx="63" cy="45" r="4.5" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="74" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#86EFAC">GEEKSFORGEEKS • GFG 160</text>
+  <text x="76" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#86EFAC">GEEKSFORGEEKS • GFG 160</text>
 
-  <!-- Hero Title & Tagline -->
-  <text x="44" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">GFG <tspan fill="url(#accentGrad)">160</tspan></text>
-  <text x="46" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#94A3B8">160 Days of DSA mastery with optimal Java code &amp; notes</text>
+  <!-- Hero Title & Subtitle -->
+  <text x="44" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-1.5" fill="#F8FAFC">GFG <tspan fill="url(#titleGrad)">160</tspan></text>
+  <text x="46" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#CBD5E1">160 Days of DSA mastery with optimal Java code &amp; notes</text>
 
-  <!-- Feature Pills -->
-  <rect x="44" y="176" width="94" height="32" rx="9" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <circle cx="60" cy="192" r="3.5" fill="#38BDF8" />
-  <text x="70" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">Java</text>
+  <!-- Colored Glass Pills -->
+  <rect x="44" y="192" width="102" height="34" rx="10" fill="#0C2438" stroke="#0284C7" stroke-width="1.2" />
+  <text x="95" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">Java</text>
 
-  <rect x="148" y="176" width="140" height="32" rx="9" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <circle cx="164" cy="192" r="3.5" fill="#2DD4BF" />
-  <text x="174" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">O(n) / O(1)</text>
+  <rect x="156" y="192" width="144" height="34" rx="10" fill="#052E2B" stroke="#0D9488" stroke-width="1.2" />
+  <text x="228" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF">O(n) / O(1)</text>
 
-  <rect x="298" y="176" width="152" height="32" rx="9" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <circle cx="314" cy="192" r="3.5" fill="#4ADE80" />
-  <text x="324" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">Problem Docs</text>
+  <rect x="310" y="192" width="150" height="34" rx="10" fill="#052E16" stroke="#16A34A" stroke-width="1.2" />
+  <text x="385" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80">Problem Docs</text>
 
-  <!-- Right Side: Code Terminal Card -->
-  <rect x="530" y="28" width="388" height="128" rx="14" fill="#080D18" fill-opacity="0.94" stroke="url(#codeStroke)" stroke-width="1.4" />
-  <rect x="530" y="28" width="388" height="32" rx="14" fill="#0F172A" />
-  <rect x="530" y="48" width="388" height="12" fill="#0F172A" />
-  <line x1="530" y1="60" x2="918" y2="60" stroke="#1E293B" stroke-width="1" />
+  <text x="46" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">Daily Consistency  •  Pattern-Tagged  •  Revision Ready</text>
 
-  <!-- Window Dots -->
-  <circle cx="550" cy="44" r="4.5" fill="#EF4444" />
-  <circle cx="566" cy="44" r="4.5" fill="#F59E0B" />
-  <circle cx="582" cy="44" r="4.5" fill="#22C55E" />
-  <text x="602" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">Solution.java</text>
-  <rect x="838" y="35" width="66" height="18" rx="9" fill="#052E16" stroke="#16A34A" stroke-width="1" />
-  <text x="871" y="47.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#4ADE80">DAY 03</text>
+  <!-- Layered Back Card (Depth Layer) -->
+  <rect x="538" y="42" width="386" height="176" rx="16" fill="#0B1324" stroke="#1E3A8A" stroke-width="1" opacity="0.65" />
 
-  <!-- Code Lines -->
-  <text x="548" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Pattern: Two Pointers • In-Place</text>
-  <text x="548" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#38BDF8">while <tspan fill="#E2E8F0">(first &lt; last) {</tspan></text>
-  <text x="566" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4ADE80">swap<tspan fill="#E2E8F0">(arr, first++, last--);</tspan></text>
-  <text x="548" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">}</text>
+  <!-- Floating Main Code Editor Card -->
+  <g filter="url(#softShadow)">
+    <rect x="518" y="26" width="394" height="184" rx="15" fill="#070C17" stroke="url(#borderGlow)" stroke-width="1.6" />
+    <rect x="518" y="26" width="394" height="34" rx="15" fill="#0F172A" />
+    <rect x="518" y="46" width="394" height="14" fill="#0F172A" />
+    <line x1="518" y1="60" x2="912" y2="60" stroke="#1E293B" stroke-width="1" />
 
-  <!-- Right Side Bottom: 3 Micro Stat Bento Cards -->
-  <rect x="530" y="168" width="122" height="58" rx="11" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="544" y="168" width="44" height="2.5" rx="1.25" fill="#22C55E" />
-  <text x="544" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="#64748B">TARGET</text>
-  <text x="544" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">160 Days</text>
+    <circle cx="538" cy="43" r="4.5" fill="#EF4444" />
+    <circle cx="554" cy="43" r="4.5" fill="#F59E0B" />
+    <circle cx="570" cy="43" r="4.5" fill="#22C55E" />
+    <text x="590" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">003-reverse-an-array.java</text>
 
-  <rect x="663" y="168" width="122" height="58" rx="11" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="677" y="168" width="44" height="2.5" rx="1.25" fill="#2DD4BF" />
-  <text x="677" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="#64748B">SOLVED</text>
-  <text x="677" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#2DD4BF">3 / 160</text>
+    <!-- Line Numbers + Syntax Highlighted Code -->
+    <text x="536" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">01</text>
+    <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 03 • Two Pointers • In-Place</text>
 
-  <rect x="796" y="168" width="122" height="58" rx="11" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
-  <rect x="810" y="168" width="44" height="2.5" rx="1.25" fill="#38BDF8" />
-  <text x="810" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="#64748B">TRACK</text>
-  <text x="810" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#38BDF8">Arrays</text>
+    <text x="536" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">02</text>
+    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public void <tspan fill="#FDE047">reverseArray</tspan><tspan fill="#E2E8F0">(int[] arr) {</tspan></text>
+
+    <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
+    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">int <tspan fill="#E2E8F0">first = </tspan><tspan fill="#2DD4BF">0</tspan><tspan fill="#E2E8F0">, last = arr.length - </tspan><tspan fill="#2DD4BF">1</tspan><tspan fill="#E2E8F0">;</tspan></text>
+
+    <text x="536" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">04</text>
+    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">while <tspan fill="#E2E8F0">(first &lt; last) </tspan><tspan fill="#4ADE80">swap</tspan><tspan fill="#E2E8F0">(arr, first++, last--);</tspan></text>
+
+    <text x="536" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">05</text>
+    <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">}</text>
+  </g>
+
+  <!-- Floating Overlapping Verdict Pill -->
+  <g filter="url(#softShadow)">
+    <rect x="650" y="196" width="248" height="36" rx="18" fill="#052E16" stroke="#22C55E" stroke-width="1.4" />
+    <circle cx="672" cy="214" r="6" fill="#22C55E" />
+    <path d="M669 214 l2.2 2.2 l4 -4.2" fill="none" stroke="#052E16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="686" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" fill="#4ADE80">ACCEPTED  •  O(n) / O(1)</text>
+  </g>
+
+  <!-- Bottom Right Micro Stat Strip -->
+  <rect x="518" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <text x="580" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">3 / 160 SOLVED</text>
+
+  <rect x="652" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <text x="714" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">DAY 03 ACTIVE</text>
+
+  <rect x="786" y="242" width="126" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <text x="849" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8">ARRAYS TRACK</text>
 </svg>
