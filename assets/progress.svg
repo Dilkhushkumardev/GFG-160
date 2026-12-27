@@ -1,60 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="100%" role="img" aria-label="GFG 160 Progress Dashboard">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="100%" role="img" aria-label="GFG 160 Progress Dashboard">
   <defs>
     <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="0%" stop-color="#070B14" />
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
     <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="0%" stop-color="#22C55E" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E" />
       <stop offset="100%" stop-color="#2DD4BF" />
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="958" height="154" rx="16" fill="url(#dashBg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="1" y="1" width="958" height="174" rx="16" fill="url(#dashBg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="34" y="1" width="160" height="2.5" rx="1.25" fill="url(#barGrad)" />
 
-  <!-- Column 1: Solved -->
-  <text x="34" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">PROBLEMS SOLVED</text>
-  <text x="34" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">3 <tspan font-size="16" font-weight="600" fill="#64748B">/ 160</tspan></text>
-  <text x="34" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#2DD4BF">1.88% completed</text>
+  <!-- Column 1: Circular Ring + Solved Count -->
+  <circle cx="72" cy="64" r="32" fill="none" stroke="#1E293B" stroke-width="7" />
+  <circle cx="72" cy="64" r="32" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 201" transform="rotate(-90 72 64)" />
+  <text x="72" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" fill="#4ADE80">1.9%</text>
 
-  <line x1="250" y1="24" x2="250" y2="90" stroke="#1E293B" stroke-width="1.2" />
+  <text x="122" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">PROBLEMS SOLVED</text>
+  <text x="122" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#F8FAFC">3 <tspan font-size="15" font-weight="600" fill="#64748B">/ 160</tspan></text>
+  <text x="122" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#2DD4BF">157 remaining</text>
+
+  <line x1="274" y1="26" x2="274" y2="100" stroke="#1E293B" stroke-width="1.2" />
 
   <!-- Column 2: Active Day -->
-  <text x="278" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">CURRENT DAY</text>
-  <text x="278" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">Day 03</text>
-  <text x="278" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#4ADE80">Arrays track active</text>
+  <text x="302" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">CURRENT MILESTONE</text>
+  <text x="302" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#F8FAFC">Day 03</text>
+  <text x="302" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#4ADE80">Arrays • 3/3 optimal</text>
 
-  <line x1="490" y1="24" x2="490" y2="90" stroke="#1E293B" stroke-width="1.2" />
+  <line x1="484" y1="26" x2="484" y2="100" stroke="#1E293B" stroke-width="1.2" />
 
-  <!-- Column 3: Difficulty Split -->
-  <text x="518" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">DIFFICULTY BREAKDOWN</text>
+  <!-- Column 3: Difficulty Split with Mini Progress Bars -->
+  <text x="512" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">DIFFICULTY SPLIT</text>
 
-  <circle cx="526" cy="60" r="5" fill="#22C55E" />
-  <text x="538" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">Easy <tspan fill="#4ADE80">3</tspan></text>
+  <text x="512" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Easy <tspan fill="#4ADE80">3</tspan></text>
+  <rect x="512" y="72" width="76" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="512" y="72" width="42" height="5" rx="2.5" fill="#22C55E" />
 
-  <circle cx="622" cy="60" r="5" fill="#38BDF8" />
-  <text x="634" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">Med <tspan fill="#38BDF8">0</tspan></text>
+  <text x="610" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Med <tspan fill="#38BDF8">0</tspan></text>
+  <rect x="610" y="72" width="76" height="5" rx="2.5" fill="#1E293B" />
 
-  <circle cx="716" cy="60" r="5" fill="#EF4444" />
-  <text x="728" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">Hard <tspan fill="#F87171">0</tspan></text>
+  <text x="708" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Hard <tspan fill="#F87171">0</tspan></text>
+  <rect x="708" y="72" width="76" height="5" rx="2.5" fill="#1E293B" />
 
-  <text x="518" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">Arrays: 3 • Complexity: O(n) / O(1)</text>
+  <text x="512" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Avg Time: O(n) • Aux Space: O(1)</text>
 
-  <line x1="812" y1="24" x2="812" y2="90" stroke="#1E293B" stroke-width="1.2" />
+  <line x1="808" y1="26" x2="808" y2="100" stroke="#1E293B" stroke-width="1.2" />
 
-  <!-- Column 4: Status -->
-  <text x="836" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">CHALLENGE</text>
-  <rect x="836" y="48" width="90" height="26" rx="13" fill="#052E16" stroke="#16A34A" stroke-width="1.2" />
-  <circle cx="852" cy="61" r="4" fill="#22C55E" />
-  <text x="863" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80">Active</text>
-  <text x="836" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Java</text>
+  <!-- Column 4: Challenge Badge -->
+  <text x="832" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">STATUS</text>
+  <rect x="832" y="53" width="96" height="27" rx="13.5" fill="#052E16" stroke="#16A34A" stroke-width="1.2" />
+  <circle cx="849" cy="66.5" r="4" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="860" y="70.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80">Active</text>
+  <text x="832" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Language: Java</text>
 
-  <!-- Progress Track -->
-  <rect x="34" y="108" width="892" height="12" rx="6" fill="#1E293B" />
-  <rect x="34" y="108" width="24" height="12" rx="6" fill="url(#barGrad)" />
+  <!-- Progress Track with Milestone Ticks -->
+  <rect x="34" y="120" width="892" height="12" rx="6" fill="#1E293B" />
+  <rect x="34" y="120" width="26" height="12" rx="6" fill="url(#barGrad)" />
+  <circle cx="58" cy="126" r="4" fill="#F8FAFC" />
+
+  <!-- Milestone Ticks -->
+  <line x1="257" y1="120" x2="257" y2="132" stroke="#0F172A" stroke-width="1.5" />
+  <line x1="480" y1="120" x2="480" y2="132" stroke="#0F172A" stroke-width="1.5" />
+  <line x1="703" y1="120" x2="703" y2="132" stroke="#0F172A" stroke-width="1.5" />
 
   <!-- Scale Footer -->
-  <text x="34" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">0%</text>
-  <text x="480" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Challenge Progress • 3 / 160 Problems</text>
-  <text x="926" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">100%</text>
+  <text x="34" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">Day 01</text>
+  <text x="257" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">Day 40</text>
+  <text x="480" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Day 80 • 1.88% Done</text>
+  <text x="703" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">Day 120</text>
+  <text x="926" y="154" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">Day 160</text>
 </svg>

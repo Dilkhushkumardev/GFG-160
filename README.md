@@ -19,6 +19,7 @@
   <a href="#-solved-problems">Solutions</a> &nbsp;•&nbsp;
   <a href="#-topic-coverage">Topics</a> &nbsp;•&nbsp;
   <a href="#-repository-structure">Structure</a> &nbsp;•&nbsp;
+  <a href="#-compile-locally">Compile</a> &nbsp;•&nbsp;
   <a href="#-explore-more">Explore More</a>
 </p>
 
@@ -44,11 +45,11 @@
 
 <br />
 
-| Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
+| Day | Problem | Pattern | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **01** | [**Second Largest**](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./001-second-largest/001-second-largest.java) | [`Notes`](./001-second-largest/README.md) |
-| **02** | [**Move All Zeroes to End**](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java) | [`Notes`](./002-move-all-zeroes-to-end/README.md) |
-| **03** | [**Reverse Array**](https://www.geeksforgeeks.org/problems/reverse-an-array/0) | `Arrays` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./003-reverse-an-array/003-reverse-an-array.java) | [`Notes`](./003-reverse-an-array/README.md) |
+| **01** | [**Second Largest**](https://www.geeksforgeeks.org/problems/second-largest3735/1) | `Single Pass` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./001-second-largest/001-second-largest.java) | [`Notes`](./001-second-largest/README.md) |
+| **02** | [**Move All Zeroes to End**](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java) | [`Notes`](./002-move-all-zeroes-to-end/README.md) |
+| **03** | [**Reverse Array**](https://www.geeksforgeeks.org/problems/reverse-an-array/0) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./003-reverse-an-array/003-reverse-an-array.java) | [`Notes`](./003-reverse-an-array/README.md) |
 
 </details>
 
