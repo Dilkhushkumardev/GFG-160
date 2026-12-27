@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 116" width="100%" role="img" aria-label="UNSTOP_100 Solutions Repository">
+  <defs>
+    <linearGradient id="unstopBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0B1930" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="298" height="114" rx="14" fill="url(#unstopBg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="20" y="1" width="90" height="3" rx="1.5" fill="#3B82F6" />
+  <rect x="20" y="20" width="34" height="34" rx="9" fill="#0F172A" stroke="#2563EB" stroke-width="1.2" />
+  <text x="37" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#60A5FA">U100</text>
+  <text x="66" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">UNSTOP_100</text>
+  <text x="66" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">100-Day Coding Sprint • Java</text>
+  <line x1="20" y1="72" x2="280" y2="72" stroke="#1E293B" stroke-width="1" />
+  <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#60A5FA">Open Repository  &#8594;</text>
+</svg>
