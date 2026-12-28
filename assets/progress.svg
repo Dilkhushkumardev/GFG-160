@@ -20,19 +20,19 @@
   <!-- Column 1: Dual Donut Gauge + Solved Count -->
   <circle cx="76" cy="68" r="34" fill="none" stroke="#1E293B" stroke-width="7.5" />
   <circle cx="76" cy="68" r="24" fill="none" stroke="#0F172A" stroke-width="3" />
-  <circle cx="76" cy="68" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="19 214" transform="rotate(-90 76 68)" />
-  <text x="76" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#4ADE80">2.5%</text>
+  <circle cx="76" cy="68" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="22 214" transform="rotate(-90 76 68)" />
+  <text x="76" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" fill="#4ADE80">3.1%</text>
 
   <text x="128" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">PROBLEMS SOLVED</text>
-  <text x="128" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="900" fill="#F8FAFC">4 <tspan font-size="15.5" font-weight="600" fill="#64748B">/ 160</tspan></text>
-  <text x="128" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#22D3EE">156 left to complete</text>
+  <text x="128" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="900" fill="#F8FAFC">5 <tspan font-size="15.5" font-weight="600" fill="#64748B">/ 160</tspan></text>
+  <text x="128" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#22D3EE">155 left to complete</text>
 
   <line x1="286" y1="26" x2="286" y2="104" stroke="#1E293B" stroke-width="1.2" />
 
   <!-- Column 2: Current Milestone -->
   <text x="312" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">CURRENT DAY</text>
-  <text x="312" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="900" fill="#F8FAFC">Day 04</text>
-  <text x="312" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#4ADE80">Arrays • 4/4 optimal</text>
+  <text x="312" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="900" fill="#F8FAFC">Day 05</text>
+  <text x="312" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#4ADE80">Arrays • 5/5 optimal</text>
 
   <line x1="484" y1="26" x2="484" y2="104" stroke="#1E293B" stroke-width="1.2" />
 
@@ -43,9 +43,9 @@
   <rect x="510" y="74" width="78" height="5.5" rx="2.75" fill="#1E293B" />
   <rect x="510" y="74" width="46" height="5.5" rx="2.75" fill="#22C55E" />
 
-  <text x="610" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Med <tspan fill="#38BDF8">1</tspan></text>
+  <text x="610" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Med <tspan fill="#38BDF8">2</tspan></text>
   <rect x="610" y="74" width="78" height="5.5" rx="2.75" fill="#1E293B" />
-  <rect x="610" y="74" width="20" height="5.5" rx="2.75" fill="#38BDF8" />
+  <rect x="610" y="74" width="34" height="5.5" rx="2.75" fill="#38BDF8" />
 
   <text x="710" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Hard <tspan fill="#F87171">0</tspan></text>
   <rect x="710" y="74" width="78" height="5.5" rx="2.75" fill="#1E293B" />
@@ -65,12 +65,12 @@
 
   <!-- 16-Block Milestone Matrix (10 days per block = 160 days) -->
   <text x="34" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#64748B">160-DAY MILESTONE TRACKER (10 DAYS PER BLOCK)</text>
-  <text x="926" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">BLOCK 01 • 4/10 DAYS</text>
+  <text x="926" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">BLOCK 01 • 5/10 DAYS</text>
 
   <!-- 16 blocks across width 892 (each 51px wide, 5px gap: 16*51 + 15*5 = 816 + 75 = 891) -->
   <rect x="34" y="144" width="51" height="24" rx="5" fill="#052E16" stroke="#22C55E" stroke-width="1.4" />
-  <rect x="36" y="146" width="21" height="20" rx="3.5" fill="url(#barGrad)" />
-  <text x="59.5" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800" fill="#F8FAFC">4/10</text>
+  <rect x="36" y="146" width="25" height="20" rx="3.5" fill="url(#barGrad)" />
+  <text x="59.5" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800" fill="#F8FAFC">5/10</text>
 
   <rect x="90" y="144" width="51" height="24" rx="5" fill="#111827" stroke="#1E293B" stroke-width="1" />
   <rect x="146" y="144" width="51" height="24" rx="5" fill="#111827" stroke="#1E293B" stroke-width="1" />
@@ -90,7 +90,7 @@
 
   <text x="34" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Day 01</text>
   <text x="257" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Day 40</text>
-  <text x="480" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Day 80 • 2.50% Completed</text>
+  <text x="480" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Day 80 • 3.13% Completed</text>
   <text x="703" y="190" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Day 120</text>
   <text x="925" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Day 160</text>
 </svg>
