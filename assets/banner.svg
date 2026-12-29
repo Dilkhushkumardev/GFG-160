@@ -86,7 +86,7 @@
     <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 06 • Boyer-Moore Voting • O(1)</text>
 
     <text x="536" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">02</text>
-    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public List&lt;Integer&gt; <tspan fill="#A5F3FC">findMajority</tspan><tspan fill="#E2E8F0">(int[] nums) {</tspan></text>
+    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#38BDF8">public ArrayList&lt;Integer&gt; <tspan fill="#A5F3FC">findMajority</tspan><tspan fill="#E2E8F0">(int[] arr) {</tspan></text>
 
     <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
     <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">if (c1 == <tspan fill="#2DD4BF">0</tspan>) { num1 = x; c1 = <tspan fill="#2DD4BF">1</tspan>; } <tspan fill="#64748B">// 2 candidates</tspan></text>
