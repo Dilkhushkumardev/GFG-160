@@ -8,14 +8,14 @@
 <br />
 
 <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1100&color=4ADE80&center=true&vCenter=true&width=640&lines=160+Days+of+DSA+Mastery+%E2%80%A2+GeeksforGeeks;Optimal+Java+Solutions+%E2%80%A2+Time+%26+Space+Verified;Day+06+Completed%3A+Majority+Element+II+%E2%80%A2+O(n)+%2F+O(1)" alt="GFG 160 Animated Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1100&color=4ADE80&center=true&vCenter=true&width=640&lines=160+Days+of+DSA+Mastery+%E2%80%A2+GeeksforGeeks;Optimal+Java+Solutions+%E2%80%A2+Time+%26+Space+Verified;Day+07+Completed%3A+Stock+Buy+and+Sell+%E2%80%A2+O(n)+%2F+O(1)" alt="GFG 160 Animated Tagline" />
 </a>
 
 <p>
   <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems"><img src="https://img.shields.io/badge/GeeksforGeeks-GFG_160-16A34A?style=flat-square&labelColor=0F172A&logo=geeksforgeeks&logoColor=white" alt="GFG 160" /></a>
   <img src="https://img.shields.io/badge/Language-Java-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Solved-6_%2F_160-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 6 of 160" />
-  <img src="https://img.shields.io/badge/Streak-Day_06-2DD4BF?style=flat-square&labelColor=0F172A" alt="Current Day 06" />
+  <img src="https://img.shields.io/badge/Solved-7_%2F_160-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 7 of 160" />
+  <img src="https://img.shields.io/badge/Streak-Day_07-2DD4BF?style=flat-square&labelColor=0F172A" alt="Current Day 07" />
 </p>
 
 <p>
@@ -51,7 +51,7 @@
 ## 🧩 Solved Problems
 
 <details open>
-<summary><strong>📅 Arrays Track — Days 01 to 06</strong> &nbsp;·&nbsp; <code>6 Solved</code> &nbsp;·&nbsp; <code>O(n) / O(1)</code></summary>
+<summary><strong>📅 Arrays Track — Days 01 to 07</strong> &nbsp;·&nbsp; <code>7 Solved</code> &nbsp;·&nbsp; <code>O(n) / O(1)</code></summary>
 
 <br />
 
@@ -63,6 +63,7 @@
 | **04** | [**Rotate Array**](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | `Reversal Algorithm` | ![Medium](https://img.shields.io/badge/Medium-6366F1?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./004-rotate-array/004-rotate-array.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./004-rotate-array/README.md) |
 | **05** | [**Next Permutation**](https://www.geeksforgeeks.org/problems/next-permutation5226/1) | `Pivot + Reverse` | ![Medium](https://img.shields.io/badge/Medium-6366F1?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./005-next-permutation/005-next-permutation.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./005-next-permutation/README.md) |
 | **06** | [**Majority Element II**](https://www.geeksforgeeks.org/problems/majority-vote/1) | `Boyer-Moore Voting` | ![Medium](https://img.shields.io/badge/Medium-6366F1?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./006-majority-element-ii/006-majority-element-ii.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./006-majority-element-ii/README.md) |
+| **07** | [**Stock Buy and Sell**](https://www.geeksforgeeks.org/problems/stock-buy-and-sell2615/1) | `Greedy Valley-Peak` | ![Medium](https://img.shields.io/badge/Medium-6366F1?style=flat-square) | `O(n)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-0284C7?style=flat-square&logo=openjdk&logoColor=white)](./007-stock-buy-and-sell/007-stock-buy-and-sell.java) | [![Notes](https://img.shields.io/badge/View-README-0D9488?style=flat-square&logo=markdown&logoColor=white)](./007-stock-buy-and-sell/README.md) |
 
 </details>
 
@@ -72,7 +73,7 @@
 
 | # | Track / Topic | Solved | Status |
 | :---: | :--- | :---: | :---: |
-| `01` | **Arrays** | `6` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `01` | **Arrays** | `7` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `02` | **Strings** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `04` | **Matrix & Hashing** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
@@ -97,6 +98,7 @@
   <a href="./004-rotate-array"><img src="https://img.shields.io/badge/Browse-004--rotate--array-6366F1?style=flat-square&labelColor=0F172A" alt="Browse 004" /></a>
   <a href="./005-next-permutation"><img src="https://img.shields.io/badge/Browse-005--next--permutation-22C55E?style=flat-square&labelColor=0F172A" alt="Browse 005" /></a>
   <a href="./006-majority-element-ii"><img src="https://img.shields.io/badge/Browse-006--majority--element--ii-2DD4BF?style=flat-square&labelColor=0F172A" alt="Browse 006" /></a>
+  <a href="./007-stock-buy-and-sell"><img src="https://img.shields.io/badge/Browse-007--stock--buy--and--sell-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse 007" /></a>
   <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-94A3B8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
 </p>
 
@@ -115,6 +117,7 @@ javac -d out 003-reverse-an-array/003-reverse-an-array.java
 javac -d out 004-rotate-array/004-rotate-array.java
 javac -d out 005-next-permutation/005-next-permutation.java
 javac -d out 006-majority-element-ii/006-majority-element-ii.java
+javac -d out 007-stock-buy-and-sell/007-stock-buy-and-sell.java
 ```
 
 </details>

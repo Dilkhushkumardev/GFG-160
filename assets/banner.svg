@@ -79,23 +79,23 @@
     <circle cx="538" cy="43" r="4.5" fill="#EF4444" />
     <circle cx="554" cy="43" r="4.5" fill="#F59E0B" />
     <circle cx="570" cy="43" r="4.5" fill="#22C55E" />
-    <text x="590" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">006-majority-element-ii.java</text>
+    <text x="590" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">007-stock-buy-and-sell.java</text>
 
     <!-- Line Numbers + Syntax Highlighted Code -->
     <text x="536" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">01</text>
-    <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 06 • Boyer-Moore Voting • O(1)</text>
+    <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 07 • Greedy Valley-Peak • O(1)</text>
 
     <text x="536" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">02</text>
-    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#38BDF8">public ArrayList&lt;Integer&gt; <tspan fill="#A5F3FC">findMajority</tspan><tspan fill="#E2E8F0">(int[] arr) {</tspan></text>
+    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public int <tspan fill="#A5F3FC">maxProfit</tspan><tspan fill="#E2E8F0">(int[] prices) {</tspan></text>
 
     <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
-    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">if (c1 == <tspan fill="#2DD4BF">0</tspan>) { num1 = x; c1 = <tspan fill="#2DD4BF">1</tspan>; } <tspan fill="#64748B">// 2 candidates</tspan></text>
+    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">int <tspan fill="#E2E8F0">profit = </tspan><tspan fill="#2DD4BF">0</tspan><tspan fill="#E2E8F0">;</tspan></text>
 
     <text x="536" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">04</text>
-    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">if <tspan fill="#E2E8F0">(c1 &gt; n / </tspan><tspan fill="#2DD4BF">3</tspan><tspan fill="#E2E8F0">) </tspan><tspan fill="#4ADE80">res.add</tspan><tspan fill="#E2E8F0">(num1); </tspan><tspan fill="#4ADE80">Collections.sort</tspan><tspan fill="#E2E8F0">(res);</tspan></text>
+    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38BDF8">if <tspan fill="#E2E8F0">(prices[i] &gt; prices[i - </tspan><tspan fill="#2DD4BF">1</tspan><tspan fill="#E2E8F0">]) </tspan><tspan fill="#4ADE80">profit</tspan><tspan fill="#E2E8F0"> += diff;</tspan></text>
 
     <text x="536" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">05</text>
-    <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">}</text>
+    <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">return <tspan fill="#E2E8F0">profit; }</tspan></text>
   </g>
 
   <!-- Floating Overlapping Verdict Pill -->
@@ -108,10 +108,10 @@
 
   <!-- Bottom Right Micro Stat Strip -->
   <rect x="518" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
-  <text x="580" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">6 / 160 SOLVED</text>
+  <text x="580" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">7 / 160 SOLVED</text>
 
   <rect x="652" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
-  <text x="714" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">DAY 06 ACTIVE</text>
+  <text x="714" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">DAY 07 ACTIVE</text>
 
   <rect x="786" y="242" width="126" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
   <text x="849" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8">ARRAYS TRACK</text>
