@@ -94,16 +94,17 @@
 </div>
 
 <p align="center">
-  <a href="./001-second-largest"><img src="https://img.shields.io/badge/Browse-001--second--largest-22C55E?style=flat-square&labelColor=0F172A" alt="Browse 001" /></a>
-  <a href="./002-move-all-zeroes-to-end"><img src="https://img.shields.io/badge/Browse-002--move--all--zeroes-2DD4BF?style=flat-square&labelColor=0F172A" alt="Browse 002" /></a>
-  <a href="./003-reverse-an-array"><img src="https://img.shields.io/badge/Browse-003--reverse--an--array-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse 003" /></a>
-  <a href="./004-rotate-array"><img src="https://img.shields.io/badge/Browse-004--rotate--array-6366F1?style=flat-square&labelColor=0F172A" alt="Browse 004" /></a>
-  <a href="./005-next-permutation"><img src="https://img.shields.io/badge/Browse-005--next--permutation-22C55E?style=flat-square&labelColor=0F172A" alt="Browse 005" /></a>
-  <a href="./006-majority-element-ii"><img src="https://img.shields.io/badge/Browse-006--majority--element--ii-2DD4BF?style=flat-square&labelColor=0F172A" alt="Browse 006" /></a>
-  <a href="./007-stock-buy-and-sell"><img src="https://img.shields.io/badge/Browse-007--stock--buy--and--sell-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse 007" /></a>
-  <a href="./008-stock-buy-and-sell-one-transaction"><img src="https://img.shields.io/badge/Browse-008--stock--buy--and--sell--1--txn-22C55E?style=flat-square&labelColor=0F172A" alt="Browse 008" /></a>
-  <a href="./009-minimize-the-heights-ii"><img src="https://img.shields.io/badge/Browse-009--minimize--the--heights--ii-6366F1?style=flat-square&labelColor=0F172A" alt="Browse 009" /></a>
-  <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-94A3B8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
+  <a href="./001-second-largest"><img src="https://img.shields.io/badge/Day-01-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 01" /></a>
+  <a href="./002-move-all-zeroes-to-end"><img src="https://img.shields.io/badge/Day-02-2DD4BF?style=flat-square&labelColor=0F172A" alt="Browse Day 02" /></a>
+  <a href="./003-reverse-an-array"><img src="https://img.shields.io/badge/Day-03-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse Day 03" /></a>
+  <a href="./004-rotate-array"><img src="https://img.shields.io/badge/Day-04-6366F1?style=flat-square&labelColor=0F172A" alt="Browse Day 04" /></a>
+  <a href="./005-next-permutation"><img src="https://img.shields.io/badge/Day-05-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 05" /></a>
+  <a href="./006-majority-element-ii"><img src="https://img.shields.io/badge/Day-06-2DD4BF?style=flat-square&labelColor=0F172A" alt="Browse Day 06" /></a>
+  <a href="./007-stock-buy-and-sell"><img src="https://img.shields.io/badge/Day-07-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse Day 07" /></a>
+  <a href="./008-stock-buy-and-sell-one-transaction"><img src="https://img.shields.io/badge/Day-08-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 08" /></a>
+  <a href="./009-minimize-the-heights-ii"><img src="https://img.shields.io/badge/Day-09-6366F1?style=flat-square&labelColor=0F172A" alt="Browse Day 09" /></a>
+  <a href="./assets"><img src="https://img.shields.io/badge/Dir-assets-94A3B8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
+  <a href="./README.md"><img src="https://img.shields.io/badge/Doc-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Browse README.md" /></a>
 </p>
 
 ---
@@ -114,15 +115,10 @@
 <summary>Compile any GFG <code>Solution</code> class locally with <strong>javac</strong></summary>
 
 ```bash
-# Compile any problem solution class
-javac -d out 001-second-largest/001-second-largest.java
-javac -d out 002-move-all-zeroes-to-end/002-move-all-zeroes-to-end.java
-javac -d out 003-reverse-an-array/003-reverse-an-array.java
-javac -d out 004-rotate-array/004-rotate-array.java
-javac -d out 005-next-permutation/005-next-permutation.java
-javac -d out 006-majority-element-ii/006-majority-element-ii.java
-javac -d out 007-stock-buy-and-sell/007-stock-buy-and-sell.java
-javac -d out 008-stock-buy-and-sell-one-transaction/008-stock-buy-and-sell-one-transaction.java
+# Pattern: compile any daily Solution class
+javac -d out <nnn>-<slug>/<nnn>-<slug>.java
+
+# Example (Day 09)
 javac -d out 009-minimize-the-heights-ii/009-minimize-the-heights-ii.java
 ```
 

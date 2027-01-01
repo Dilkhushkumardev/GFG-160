@@ -59,7 +59,7 @@
   <text x="95" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">Java</text>
 
   <rect x="156" y="192" width="144" height="34" rx="10" fill="#052E2B" stroke="#0D9488" stroke-width="1.2" />
-  <text x="228" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF">O(n) / O(1)</text>
+  <text x="228" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF">Time &amp; Space</text>
 
   <rect x="310" y="192" width="150" height="34" rx="10" fill="#052E16" stroke="#16A34A" stroke-width="1.2" />
   <text x="385" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80">Problem Docs</text>
@@ -89,10 +89,10 @@
     <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38BDF8">public int <tspan fill="#A5F3FC">getMinDiff</tspan><tspan fill="#E2E8F0">(int[] arr, int k) {</tspan></text>
 
     <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
-    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#E2E8F0">Arrays.sort(arr); <tspan fill="#38BDF8">int</tspan> ans = arr[n - <tspan fill="#2DD4BF">1</tspan>] - arr[<tspan fill="#2DD4BF">0</tspan>];</text>
+    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#E2E8F0"><tspan fill="#38BDF8">int</tspan> n = arr.length; Arrays.sort(arr);</text>
 
     <text x="536" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">04</text>
-    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4ADE80">ans <tspan fill="#E2E8F0">= Math.min(ans, maxH - minH);</tspan></text>
+    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4ADE80">ans <tspan fill="#E2E8F0">= Math.min(ans, maxHeight - minHeight);</tspan></text>
 
     <text x="536" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">05</text>
     <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">return <tspan fill="#E2E8F0">ans; }</tspan></text>
