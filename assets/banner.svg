@@ -79,39 +79,39 @@
     <circle cx="538" cy="43" r="4.5" fill="#EF4444" />
     <circle cx="554" cy="43" r="4.5" fill="#F59E0B" />
     <circle cx="570" cy="43" r="4.5" fill="#22C55E" />
-    <text x="590" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8">008-stock-buy-and-sell-one-transaction.java</text>
+    <text x="590" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#94A3B8">009-minimize-the-heights-ii.java</text>
 
     <!-- Line Numbers + Syntax Highlighted Code -->
     <text x="536" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">01</text>
-    <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 08 • Min-So-Far Greedy • O(1)</text>
+    <text x="562" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">// Day 09 • Greedy + Sorting • O(n log n)</text>
 
     <text x="536" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">02</text>
-    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">public int <tspan fill="#A5F3FC">maxProfit</tspan><tspan fill="#E2E8F0">(int[] prices) {</tspan></text>
+    <text x="562" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38BDF8">public int <tspan fill="#A5F3FC">getMinDiff</tspan><tspan fill="#E2E8F0">(int[] arr, int k) {</tspan></text>
 
     <text x="536" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">03</text>
-    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#38BDF8">int <tspan fill="#E2E8F0">minPrice = prices[</tspan><tspan fill="#2DD4BF">0</tspan><tspan fill="#E2E8F0">], maxProfit = </tspan><tspan fill="#2DD4BF">0</tspan><tspan fill="#E2E8F0">;</tspan></text>
+    <text x="578" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#E2E8F0">Arrays.sort(arr); <tspan fill="#38BDF8">int</tspan> ans = arr[n - <tspan fill="#2DD4BF">1</tspan>] - arr[<tspan fill="#2DD4BF">0</tspan>];</text>
 
     <text x="536" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">04</text>
-    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4ADE80">maxProfit <tspan fill="#E2E8F0">= Math.max(maxProfit, p - minPrice);</tspan></text>
+    <text x="578" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4ADE80">ans <tspan fill="#E2E8F0">= Math.min(ans, maxH - minH);</tspan></text>
 
     <text x="536" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">05</text>
-    <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">return <tspan fill="#E2E8F0">maxProfit; }</tspan></text>
+    <text x="562" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">return <tspan fill="#E2E8F0">ans; }</tspan></text>
   </g>
 
   <!-- Floating Overlapping Verdict Pill -->
   <g filter="url(#softShadow)">
-    <rect x="650" y="196" width="248" height="36" rx="18" fill="#052E16" stroke="#22C55E" stroke-width="1.4" />
-    <circle cx="672" cy="214" r="6" fill="#22C55E" />
-    <path d="M669 214 l2.2 2.2 l4 -4.2" fill="none" stroke="#052E16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-    <text x="686" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" fill="#4ADE80">ACCEPTED  •  O(n) / O(1)</text>
+    <rect x="642" y="196" width="256" height="36" rx="18" fill="#052E16" stroke="#22C55E" stroke-width="1.4" />
+    <circle cx="664" cy="214" r="6" fill="#22C55E" />
+    <path d="M661 214 l2.2 2.2 l4 -4.2" fill="none" stroke="#052E16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="678" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#4ADE80">ACCEPTED • O(n log n) / O(1)</text>
   </g>
 
   <!-- Bottom Right Micro Stat Strip -->
   <rect x="518" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
-  <text x="580" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">8 / 160 SOLVED</text>
+  <text x="580" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">9 / 160 SOLVED</text>
 
   <rect x="652" y="242" width="124" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
-  <text x="714" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">DAY 08 ACTIVE</text>
+  <text x="714" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">DAY 09 ACTIVE</text>
 
   <rect x="786" y="242" width="126" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
   <text x="849" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8">ARRAYS TRACK</text>
