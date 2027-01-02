@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://www.geeksforgeeks.org/batch/gfg-160-problems">
-  <img src="https://raw.githubusercontent.com/Dilkhushkumardev/GFG-160/main/assets/banner.svg?v=10" alt="GFG 160 - 160 Days of Problem Solving in Java" width="100%" />
+  <img src="./assets/banner.svg" alt="GFG 160 - 160 Days of Problem Solving in Java" width="100%" />
 </a>
 
 <br />
@@ -43,7 +43,7 @@
 ## 📊 Progress Dashboard
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Dilkhushkumardev/GFG-160/main/assets/progress.svg?v=10" alt="GFG 160 Progress Dashboard" width="100%" />
+  <img src="./assets/progress.svg" alt="GFG 160 Progress Dashboard" width="100%" />
 </div>
 
 ---
